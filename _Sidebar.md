@@ -17,3 +17,6 @@
 🔗 **External Resources**  
 - [Django Documentation](https://docs.djangoproject.com/en/stable/)  
 - [Python Official Docs](https://docs.python.org/3/)
+
+***
+
