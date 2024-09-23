@@ -10,7 +10,7 @@ Welcome to the **Click & Cake** project Wiki. This wiki provides all the necessa
 - Paulina Cerón
 
 ## Navigation
-1. [Deliverable 1](./Deliverable1)
+1. [Deliverable 1](./Deliverable 1)
 2. [Coding Style Guide](./Coding-Style-Guide)
 3. [Programming Rules](./Programming-Rules)
 
