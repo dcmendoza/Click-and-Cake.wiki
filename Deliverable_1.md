@@ -1,4 +1,4 @@
-# Click & Cake
+# Click & Cake 🍰
 
 This page contains the main elements of the project deliverable, including project description, diagrams, and implementation details.
 
