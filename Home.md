@@ -1,4 +1,4 @@
-# Click & Cake Wiki 🍰
+# 🛒 Click & Cake Wiki
 
 Welcome to the **Click & Cake** project Wiki. This wiki provides all the necessary information about the development, style guide, and deliverables for the project.
 
