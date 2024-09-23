@@ -4,6 +4,7 @@
 - **Variables**: Use **snake_case** (lowercase with underscores). Example: `total_price`, `user_cart`.
 - **Classes**: Use **CamelCase** for class names. Example: `OrderHistory`, `UserProfile`.
 - **Functions**: Use **snake_case** with descriptive names. Example: `get_order_total()`, `process_payment()`.
+- **Language**: Use **English** for all the code you implement.
 
 ## 2. Indentation and Spacing
 - Use **tab** for indentation, the tab size should be 4.
