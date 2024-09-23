@@ -1,7 +1,7 @@
 # 📚 **Wiki Navigation**
 
 - [🏠 Home](./Home)
-- [📦 Deliverable](./Deliverable_1)
+- [📦 Deliverable 1](./Deliverable_1)
 - [📝 Coding Style Guide](./Coding-Style-Guide)
 - [⚙️ Programming Rules](./Programming-Rules)
 
