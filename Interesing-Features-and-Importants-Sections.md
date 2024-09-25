@@ -30,3 +30,16 @@ En esta página se describen cuatro funcionalidades interesantes implementadas e
 
 **En esta imagen se pueden ver todas las funcionalidades interesantes**
 ![image](https://github.com/user-attachments/assets/427ed470-e5b8-4ce3-8fa9-492a17057eff)
+
+
+
+# **Pantallazos**
+
+*Landing Page*
+![image](https://github.com/user-attachments/assets/3cd3455b-625f-41c8-b9be-6930b253f584)
+
+*Login*
+![image](https://github.com/user-attachments/assets/e2418e8e-87bf-492d-aeaa-6cc876770bec)
+
+*Register*
+![image](https://github.com/user-attachments/assets/f57ce4f6-6833-4157-8543-951290c0b33f)
