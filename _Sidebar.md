@@ -4,6 +4,8 @@
 - [📦 Deliverable 1](./Deliverable_1)
 - [📝 Coding Style Guide](./Coding-Style-Guide)
 - [⚙️ Programming Rules](./Programming-Rules)
+- [💡 Interesting Features](./Interesing-Features)
+
 
 ---
 
